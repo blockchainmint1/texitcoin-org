@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
-// Honest Money Hour: Tuesdays & Thursdays, 12:00pm–2:00pm America/Chicago
-const LIVE_WEEKDAYS_SHORT = ["Tue", "Thu"];
+// Honest Money Hour: Thursdays, 12:00pm–2:00pm America/Chicago
+const LIVE_WEEKDAYS_SHORT = ["Thu"];
 const LIVE_START_HOUR_CT = 12; // noon
 const LIVE_END_HOUR_CT = 14; // 2pm (2-hour window)
 
@@ -123,7 +123,7 @@ export function icsForNextCall(): string {
     "SUMMARY:Honest Money Hour — TEXITcoin Live",
     "DESCRIPTION:Weekly live call with Bobby Gray. Watch at https://streamtxc.com/live",
     "URL:https://texitcoin.org/zoom",
-    "RRULE:FREQ=WEEKLY;BYDAY=TU,TH",
+    "RRULE:FREQ=WEEKLY;BYDAY=TH",
     "END:VEVENT",
     "END:VCALENDAR",
   ].join("\r\n");

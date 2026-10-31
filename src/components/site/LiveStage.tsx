@@ -104,7 +104,7 @@ export function LiveStage() {
         day: "numeric",
         timeZone: "America/Chicago",
       })
-    : "Tuesday";
+    : "Thursday";
   const timeLabel = "12:00 CDT";
 
   return (

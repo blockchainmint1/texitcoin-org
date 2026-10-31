@@ -33,7 +33,7 @@ function upcomingCalls(now = new Date()) {
   const seen = new Set<string>();
   for (let i = 0; i <= DAYS_AHEAD; i++) {
     const { ymd, weekday } = chicagoYmdWeekday(new Date(now.getTime() + i * 86400000));
-    if (seen.has(ymd) || (weekday !== "Tue" && weekday !== "Thu")) continue;
+    if (seen.has(ymd) || weekday !== "Thu") continue;
     seen.add(ymd);
     const off = chicagoOffset(ymd);
     const ends = new Date(`${ymd}T14:00:00${off}`);
@@ -42,7 +42,7 @@ function upcomingCalls(now = new Date()) {
       id: `txc-live-${ymd}`,
       title: "Honest Money Hour — TEXITcoin Live",
       description:
-        "Live call with Bobby Gray every Tuesday and Thursday at noon Central. TEXITcoin news, mining, and the honest money ecosystem.",
+        "Live call with Bobby Gray every Thursday at noon Central. TEXITcoin news, mining, and the honest money ecosystem.",
       starts_at: `${ymd}T12:00:00${off}`,
       ends_at: `${ymd}T14:00:00${off}`,
       location: "Online",
