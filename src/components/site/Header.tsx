@@ -155,7 +155,7 @@ export function Header() {
             <>
               <span className="inline-flex h-2 w-2 rounded-full bg-primary-foreground animate-pulse" aria-hidden />
               <span>
-                <span className="font-display uppercase tracking-[0.18em] mr-2">Live Tue & Thu</span>
+                <span className="font-display uppercase tracking-[0.18em] mr-2">Live Thursdays</span>
                 Honest Money Hour with Bobby Gray · Noon Central
               </span>
               <span className="inline-flex items-center gap-1 underline-offset-2 group-hover:underline">
