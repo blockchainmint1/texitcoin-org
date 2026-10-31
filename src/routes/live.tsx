@@ -12,12 +12,12 @@ export const Route = createFileRoute("/live")({
       {
         name: "description",
         content:
-          "TEXITcoin goes live with Bobby Gray every Tuesday and Thursday at noon Central. Watch the stream here, or catch the simulcast on X, Facebook and YouTube.",
+          "TEXITcoin goes live with Bobby Gray every Thursday at noon Central. Watch the stream here, or catch the simulcast on X, Facebook and YouTube.",
       },
       { property: "og:title", content: "Watch Live — TEXITcoin Honest Money Hour" },
       {
         property: "og:description",
-        content: "Live Tuesdays & Thursdays at noon Central with Bobby Gray.",
+        content: "Live Thursdays at noon Central with Bobby Gray.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -45,13 +45,12 @@ function LivePage() {
           <div className="mx-auto max-w-6xl grid gap-10 lg:grid-cols-[1fr_1fr]">
             <div>
               <h2 className="font-display text-3xl font-bold">
-                Two calls a week now
+                One call a week now
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Bobby hosts the Honest Money Hour live on <strong>Tuesdays</strong>{" "}
-                and <strong>Thursdays</strong> at 12:00pm Central. Same format both
-                nights: what happened this week, what's shipping next, and open Q&amp;A
-                with no script and no edits.
+                Bobby hosts the Honest Money Hour live on <strong>Thursdays</strong>{" "}
+                at 12:00pm Central: what happened this week, what's shipping next,
+                and open Q&amp;A with no script and no edits.
               </p>
               <p className="mt-4 text-muted-foreground">
                 Miss one? Every call lands in the archive with an AI summary and the

@@ -27,3 +27,5 @@
 - [x] Read Bobby's BitMart shutdown article and correct the SEEDS draft to cover both lost assets and lost trading volume; keep unpublished.
 - [x] Review the hearing breakdown against the filed respondents' brief, correct conflicting claims, and incorporate both briefs.
 - [x] Verify the hearing breakdown remains unpublished with no announcement sent.
+- [x] Move Honest Money Hour to Thursdays only: sticky header, /live, /zoom, reminder box, welcome email, search index, calendar file, and event sync all say Thursday; verified in preview with a schedule test.
+- [ ] Restore the honest.money shared key this site holds — it is rejected (401), so the daily calendar sync is failing and stale Tuesday listings (e.g. Nov 3) cannot be cancelled on honest.money/hub/calendar.

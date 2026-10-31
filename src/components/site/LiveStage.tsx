@@ -104,7 +104,7 @@ export function LiveStage() {
         day: "numeric",
         timeZone: "America/Chicago",
       })
-    : "Tuesday";
+    : "Thursday";
   const timeLabel = "12:00 CDT";
 
   return (
@@ -156,7 +156,7 @@ export function LiveStage() {
           ) : (
             <>
               <Radio className="h-3 w-3 text-primary animate-pulse" />
-              Honest Money Hour · Tue & Thu noon CT
+              Honest Money Hour · Thu noon CT
             </>
           )}
         </div>
