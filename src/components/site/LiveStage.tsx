@@ -1,14 +1,9 @@
 import { Radio, Calendar } from "lucide-react";
 import { useLiveWindow, icsForNextCall } from "@/lib/live-window";
-import { useLiveStatus } from "@/lib/use-live-status";
+import { useStreamTxcLive } from "@/lib/use-streamtxc-live";
 import { useCallback } from "react";
 
 const STREAM_WATCH_URL = "https://streamtxc.com/live";
-
-function embedUrlForWallet(wallet: string | null): string {
-  const id = wallet ?? "TmmoqqhcfBZWRG8feCTE2c4N4BsADgwD1m";
-  return `https://stream.texitcoin.org/embed/live/by-wallet/${id}?autoplay=1&mute=1`;
-}
 const X_LIVE_URL = "https://x.com/texitcoin";
 
 const FACEBOOK_LIVE_URL = "https://www.facebook.com/profile.php?id=61559875176657";
@@ -82,8 +77,8 @@ function TimeCell({ value, label }: { value: number; label: string }) {
 
 export function LiveStage() {
   const { nextStart, days, hours, minutes, seconds } = useLiveWindow();
-  const { isLive, wallet } = useLiveStatus();
-  const streamEmbedUrl = embedUrlForWallet(wallet);
+  const { isLive, title, embedUrl, watchUrl } = useStreamTxcLive();
+  const streamWatchHref = isLive && watchUrl ? watchUrl : STREAM_WATCH_URL;
 
   const downloadIcs = useCallback(() => {
     const blob = new Blob([icsForNextCall()], { type: "text/calendar" });
@@ -112,11 +107,11 @@ export function LiveStage() {
       {/* Left: video / poster surface */}
       <div className="overflow-hidden rounded-2xl border border-border bg-black shadow-card">
         <div className="relative aspect-video w-full">
-          {isLive ? (
+          {isLive && embedUrl ? (
             <iframe
-              src={streamEmbedUrl}
-              title="TEXITcoin Live"
-              allow="autoplay; fullscreen; picture-in-picture"
+              src={embedUrl}
+              title={title ?? "TEXITcoin Live"}
+              allow="autoplay; fullscreen"
               allowFullScreen
               className="absolute inset-0 h-full w-full"
             />
@@ -181,7 +176,7 @@ export function LiveStage() {
 
         <div className="mt-6 flex flex-wrap gap-3">
           <IconLink
-            href={STREAM_WATCH_URL}
+            href={streamWatchHref}
             label="Watch on streamTXC"
             icon={<StreamTXCIcon className="h-6 w-6 text-primary" />}
           />

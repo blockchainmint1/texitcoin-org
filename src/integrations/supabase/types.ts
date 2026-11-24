@@ -487,6 +487,57 @@ export type Database = {
         }
         Relationships: []
       }
+      streamtxc_live_nonces: {
+        Row: {
+          created_at: string
+          nonce: string
+        }
+        Insert: {
+          created_at?: string
+          nonce: string
+        }
+        Update: {
+          created_at?: string
+          nonce?: string
+        }
+        Relationships: []
+      }
+      streamtxc_live_state: {
+        Row: {
+          embed_url: string | null
+          id: number
+          is_live: boolean
+          last_seen_at: string | null
+          started_at: string | null
+          stream_id: string | null
+          title: string | null
+          updated_at: string
+          watch_url: string | null
+        }
+        Insert: {
+          embed_url?: string | null
+          id?: number
+          is_live?: boolean
+          last_seen_at?: string | null
+          started_at?: string | null
+          stream_id?: string | null
+          title?: string | null
+          updated_at?: string
+          watch_url?: string | null
+        }
+        Update: {
+          embed_url?: string | null
+          id?: number
+          is_live?: boolean
+          last_seen_at?: string | null
+          started_at?: string | null
+          stream_id?: string | null
+          title?: string | null
+          updated_at?: string
+          watch_url?: string | null
+        }
+        Relationships: []
+      }
       suppressed_emails: {
         Row: {
           created_at: string

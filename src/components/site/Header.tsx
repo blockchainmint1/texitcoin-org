@@ -5,7 +5,7 @@ import logo from "@/assets/txc-logo.png";
 import { LivePrice } from "./LivePrice";
 import { ThemeToggle } from "./ThemeToggle";
 import { SiteSearch } from "./SiteSearch";
-import { useLiveStatus } from "@/lib/use-live-status";
+import { useStreamTxcLive } from "@/lib/use-streamtxc-live";
 
 type NavLink = { label: string; href: string; external?: boolean; internal?: boolean };
 type NavItem =
@@ -100,7 +100,7 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [openSub, setOpenSub] = useState<string | null>(null);
-  const { isLive } = useLiveStatus();
+  const { isLive } = useStreamTxcLive();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);

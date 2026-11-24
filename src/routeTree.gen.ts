@@ -64,6 +64,7 @@ import { Route as ScreenplaySeasonRouteImport } from './routes/screenplay_.$seas
 import { Route as ZoomSlugRouteImport } from './routes/zoom_.$slug'
 import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
 import { Route as ApiPublicLegalFeesRouteImport } from './routes/api/public/legal-fees'
+import { Route as ApiPublicStreamtxcLiveRouteImport } from './routes/api/public/streamtxc-live'
 import { Route as ApiPublicTrackRouteImport } from './routes/api/public/track'
 import { Route as LovableEmailEventsRouteImport } from './routes/lovable/email/events'
 import { Route as ApiPublicHooksSyncEventsRouteImport } from './routes/api/public/hooks/sync-events'
@@ -355,6 +356,11 @@ const ApiPublicLegalFeesRoute = ApiPublicLegalFeesRouteImport.update({
   path: '/api/public/legal-fees',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicStreamtxcLiveRoute = ApiPublicStreamtxcLiveRouteImport.update({
+  id: '/api/public/streamtxc-live',
+  path: '/api/public/streamtxc-live',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicTrackRoute = ApiPublicTrackRouteImport.update({
   id: '/api/public/track',
   path: '/api/public/track',
@@ -466,6 +472,7 @@ export interface FileRoutesByFullPath {
   '/zoom/$slug': typeof ZoomSlugRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/legal-fees': typeof ApiPublicLegalFeesRoute
+  '/api/public/streamtxc-live': typeof ApiPublicStreamtxcLiveRoute
   '/api/public/track': typeof ApiPublicTrackRoute
   '/lovable/email/events': typeof LovableEmailEventsRoute
   '/api/public/hooks/sync-events': typeof ApiPublicHooksSyncEventsRoute
@@ -532,6 +539,7 @@ export interface FileRoutesByTo {
   '/zoom/$slug': typeof ZoomSlugRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/legal-fees': typeof ApiPublicLegalFeesRoute
+  '/api/public/streamtxc-live': typeof ApiPublicStreamtxcLiveRoute
   '/api/public/track': typeof ApiPublicTrackRoute
   '/lovable/email/events': typeof LovableEmailEventsRoute
   '/api/public/hooks/sync-events': typeof ApiPublicHooksSyncEventsRoute
@@ -600,6 +608,7 @@ export interface FileRoutesById {
   '/zoom_/$slug': typeof ZoomSlugRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/legal-fees': typeof ApiPublicLegalFeesRoute
+  '/api/public/streamtxc-live': typeof ApiPublicStreamtxcLiveRoute
   '/api/public/track': typeof ApiPublicTrackRoute
   '/lovable/email/events': typeof LovableEmailEventsRoute
   '/api/public/hooks/sync-events': typeof ApiPublicHooksSyncEventsRoute
@@ -668,6 +677,7 @@ export interface FileRouteTypes {
     | '/zoom/$slug'
     | '/.mcp/invoke-tool/$tool'
     | '/api/public/legal-fees'
+    | '/api/public/streamtxc-live'
     | '/api/public/track'
     | '/lovable/email/events'
     | '/api/public/hooks/sync-events'
@@ -734,6 +744,7 @@ export interface FileRouteTypes {
     | '/zoom/$slug'
     | '/.mcp/invoke-tool/$tool'
     | '/api/public/legal-fees'
+    | '/api/public/streamtxc-live'
     | '/api/public/track'
     | '/lovable/email/events'
     | '/api/public/hooks/sync-events'
@@ -801,6 +812,7 @@ export interface FileRouteTypes {
     | '/zoom_/$slug'
     | '/.mcp/invoke-tool/$tool'
     | '/api/public/legal-fees'
+    | '/api/public/streamtxc-live'
     | '/api/public/track'
     | '/lovable/email/events'
     | '/api/public/hooks/sync-events'
@@ -868,6 +880,7 @@ export interface RootRouteChildren {
   ZoomSlugRoute: typeof ZoomSlugRoute
   Char91DotmcpChar93InvokeToolToolRoute: typeof Char91DotmcpChar93InvokeToolToolRoute
   ApiPublicLegalFeesRoute: typeof ApiPublicLegalFeesRoute
+  ApiPublicStreamtxcLiveRoute: typeof ApiPublicStreamtxcLiveRoute
   ApiPublicTrackRoute: typeof ApiPublicTrackRoute
   LovableEmailEventsRoute: typeof LovableEmailEventsRoute
   ApiPublicHooksSyncEventsRoute: typeof ApiPublicHooksSyncEventsRoute
@@ -1267,6 +1280,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicLegalFeesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/streamtxc-live': {
+      id: '/api/public/streamtxc-live'
+      path: '/api/public/streamtxc-live'
+      fullPath: '/api/public/streamtxc-live'
+      preLoaderRoute: typeof ApiPublicStreamtxcLiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/track': {
       id: '/api/public/track'
       path: '/api/public/track'
@@ -1407,6 +1427,7 @@ const rootRouteChildren: RootRouteChildren = {
   ZoomSlugRoute: ZoomSlugRoute,
   Char91DotmcpChar93InvokeToolToolRoute: Char91DotmcpChar93InvokeToolToolRoute,
   ApiPublicLegalFeesRoute: ApiPublicLegalFeesRoute,
+  ApiPublicStreamtxcLiveRoute: ApiPublicStreamtxcLiveRoute,
   ApiPublicTrackRoute: ApiPublicTrackRoute,
   LovableEmailEventsRoute: LovableEmailEventsRoute,
   ApiPublicHooksSyncEventsRoute: ApiPublicHooksSyncEventsRoute,
