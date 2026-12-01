@@ -20,6 +20,21 @@ export type Entry = {
 
 export const ENTRIES: Entry[] = [
   {
+    date: "20 Nov 2026",
+    title: "The Record Closes — Now We Wait on the Judge",
+    tone: "filing",
+    tag: "RECORD CLOSED",
+    body: "Both sides filed their final paperwork on November 20, officially closing the evidentiary record. First is the Joint Stipulation of Undisputed Findings of Fact — the agreed baseline both sides signed off on, including that the Emergency Order was issued without prior notice or a hearing, that the State's investigator never contacted Bobby, requested records, or visited a mining site before issuing it, and that the Order does not allege TXC itself is a security. Alongside it, the TSSB Enforcement Division filed its own Proposed Findings of Fact and Conclusions of Law (45 proposed findings and 7 legal conclusions), still asking the judge to treat the Mining Packages as unregistered securities, find fraud by omission, and keep the Emergency Order in place. Neither side's proposed findings are rulings — they're each side's pitch to the judge. With the record now closed, Judge DeAngelo's Proposal for Decision is due 25 Jan 2027. The Emergency Order remains in place while we wait. Read both filings yourself.",
+    link: {
+      label: "Joint Stipulation of Undisputed Findings of Fact (PDF, 13 pages)",
+      href: "https://texitcoin.org/api/public/ipfs/Qmepd36uXgYa3RUtYSc3FbHuGxEgLDiR2caEqkuj5WeKJ3",
+    },
+    secondaryLink: {
+      label: "The State's proposed findings of fact and conclusions of law (PDF, 12 pages)",
+      href: "https://texitcoin.org/api/public/ipfs/QmUM4PHXZmqprq6U9iwcMhQ3zVWMbnF2NRXGSge9Wn6jS8",
+    },
+  },
+  {
     date: "23 Oct 2026",
     title: "Our Reply Is Filed — Now Finish the Record and Decide",
     tone: "filing",

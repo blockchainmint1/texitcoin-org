@@ -90,13 +90,13 @@ function useLegalFees() {
 
 function getTLDR(feesAmount: string | null) {
   return [
-    "Our reply brief and proposed findings were filed 23 Oct 2026 — no ruling yet; the Emergency Order remains in place",
+    "The evidentiary record closed 20 Nov 2026 — no ruling yet; the Emergency Order remains in place",
     "Mining Package sales continue outside Texas — the C&D stops Texas sales only",
     "Texas remains restricted — no buying, selling, or earning hash power under the C&D",
     "We're transitioning from Avi Perry and Quinn Emanuel to Larry Friedman and Friedman & Feiger",
     `${feesAmount ?? "Over $5 million"} out of pocket so far on legal costs (and climbing)`,
     "TEXITcoin network remains active — no disruption in service to community",
-    "Joint stipulation due and record closes 20 Nov 2026; judge's Proposal for Decision due 25 Jan 2027",
+    "Joint stipulation and closing findings filed 20 Nov 2026; judge's Proposal for Decision due 25 Jan 2027",
     "Don't take our word for it — read the filed briefs, orders, and hearing transcripts in the timeline below",
   ];
 }
