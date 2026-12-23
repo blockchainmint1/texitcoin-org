@@ -41,6 +41,7 @@ import { Route as ScreenplayRouteImport } from './routes/screenplay'
 import { Route as SearchRouteImport } from './routes/search'
 import { Route as SecAndCryptoRouteImport } from './routes/sec-and-crypto'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SsoRouteImport } from './routes/sso'
 import { Route as StatsRouteImport } from './routes/stats'
 import { Route as TeamRouteImport } from './routes/team'
 import { Route as TermsRouteImport } from './routes/terms'
@@ -235,6 +236,11 @@ const SecAndCryptoRoute = SecAndCryptoRouteImport.update({
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SsoRoute = SsoRouteImport.update({
+  id: '/sso',
+  path: '/sso',
   getParentRoute: () => rootRouteImport,
 } as any)
 const StatsRoute = StatsRouteImport.update({
@@ -449,6 +455,7 @@ export interface FileRoutesByFullPath {
   '/search': typeof SearchRoute
   '/sec-and-crypto': typeof SecAndCryptoRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sso': typeof SsoRoute
   '/stats': typeof StatsRoute
   '/team': typeof TeamRoute
   '/terms': typeof TermsRoute
@@ -516,6 +523,7 @@ export interface FileRoutesByTo {
   '/search': typeof SearchRoute
   '/sec-and-crypto': typeof SecAndCryptoRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sso': typeof SsoRoute
   '/stats': typeof StatsRoute
   '/team': typeof TeamRoute
   '/terms': typeof TermsRoute
@@ -585,6 +593,7 @@ export interface FileRoutesById {
   '/search': typeof SearchRoute
   '/sec-and-crypto': typeof SecAndCryptoRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sso': typeof SsoRoute
   '/stats': typeof StatsRoute
   '/team': typeof TeamRoute
   '/terms': typeof TermsRoute
@@ -654,6 +663,7 @@ export interface FileRouteTypes {
     | '/search'
     | '/sec-and-crypto'
     | '/sitemap.xml'
+    | '/sso'
     | '/stats'
     | '/team'
     | '/terms'
@@ -721,6 +731,7 @@ export interface FileRouteTypes {
     | '/search'
     | '/sec-and-crypto'
     | '/sitemap.xml'
+    | '/sso'
     | '/stats'
     | '/team'
     | '/terms'
@@ -789,6 +800,7 @@ export interface FileRouteTypes {
     | '/search'
     | '/sec-and-crypto'
     | '/sitemap.xml'
+    | '/sso'
     | '/stats'
     | '/team'
     | '/terms'
@@ -858,6 +870,7 @@ export interface RootRouteChildren {
   SearchRoute: typeof SearchRoute
   SecAndCryptoRoute: typeof SecAndCryptoRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  SsoRoute: typeof SsoRoute
   StatsRoute: typeof StatsRoute
   TeamRoute: typeof TeamRoute
   TermsRoute: typeof TermsRoute
@@ -1117,6 +1130,13 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sso': {
+      id: '/sso'
+      path: '/sso'
+      fullPath: '/sso'
+      preLoaderRoute: typeof SsoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/stats': {
@@ -1404,6 +1424,7 @@ const rootRouteChildren: RootRouteChildren = {
   SearchRoute: SearchRoute,
   SecAndCryptoRoute: SecAndCryptoRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  SsoRoute: SsoRoute,
   StatsRoute: StatsRoute,
   TeamRoute: TeamRoute,
   TermsRoute: TermsRoute,
